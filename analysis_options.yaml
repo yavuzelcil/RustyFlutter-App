@@ -1,0 +1,22 @@
+include: package:flutter_lints/flutter.yaml
+
+linter:
+  rules:
+    prefer_const_constructors: true
+    prefer_const_literals_to_create_immutables: true
+    avoid_print: true
+    prefer_single_quotes: true
+    unnecessary_null_checks: true
+    avoid_unnecessary_containers: true
+    prefer_interpolation_to_compose_strings: true
+    unnecessary_this: true
+    use_key_in_widget_constructors: true
+    prefer_final_fields: true
+    prefer_const_declarations: true
+    
+analyzer:
+  exclude:
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"
+    - "**/generated/**"
+    - "lib/rust/**"
