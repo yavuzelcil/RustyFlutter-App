@@ -89,5 +89,6 @@ pub fn get_upcoming_appointments() -> Result<Vec<String>> {
     Ok(json_list)
 }
 
-/// Flutter Rust Bridge otomatik kod üretimi için gerekli
-flutter_rust_bridge::frb(init);
+// Flutter Rust Bridge otomatik kod üretimi için gerekli
+// flutter_rust_bridge::frb(init);
+    
